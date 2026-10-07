@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 1.0.0b260721
+  version: "1.0.0b260910"
 
 package:
   name: agent-framework-anthropic
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/agent-framework-anthropic/agent_framework_anthropic-${{ version }}.tar.gz
-  sha256: dc5d51321375e3dec0dd204561ed0dd0c7362f39abf43b17125e6d52a1a1aa74
+  sha256: 11ff5e7bd4db844b950beac3959acb5b8385eb586f05fedc922becef5265f801
 
 build:
   number: 0
